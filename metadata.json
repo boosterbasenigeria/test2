@@ -1,0 +1,6 @@
+{
+  "name": "Adegbole Precious-Jewel Academy And High School",
+  "description": "Official web portal and student success portal for Adegbole Precious-Jewel Academy And High School (APJAS) featuring academic programs, innovation portfolios, campus tours, fee calculator, AI admissions assistant, and interactive contact/admissions portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
